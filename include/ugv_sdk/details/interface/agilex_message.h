@@ -77,6 +77,9 @@ typedef struct {
   AgxControlMode control_mode;
   float battery_voltage;
   uint16_t error_code;
+  // Raw bytes 6-7: reserved/count in legacy V2, low error bits on Ranger Mini
+  // V3.
+  uint16_t system_state_tail;
 } SystemStateMessage;
 
 typedef struct {
